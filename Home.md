@@ -1,3 +1,4 @@
 Welcome to the TinyCircuit-Altimeter wiki!
 
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/22/3a/ca/c9/d5/92d037c5f87586c8507b143fcb8648db_preview_featured.jpg)
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/dd/3b/cb/8b/64/293c892391bbb713d0f96dc32d9d9d2e_preview_featured.jpg)
+
