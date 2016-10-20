@@ -1,5 +1,24 @@
 Welcome to the TinyCircuit-Altimeter wiki!
 
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/dd/3b/cb/8b/64/293c892391bbb713d0f96dc32d9d9d2e_preview_featured.jpg)
+Minimalist but small and precise altimeter based on wonderfull TINYSCREEN+ (PROCESSOR, color OLED, RTC, USB, LIPO battery...) , BMP280 barometric pressure sensor board, and optional micro-sd card to record values.
+
+You can
+
+* adjust altitude référence
+* adjust sample interval (1s to 3600s)
+* adjust RTC clock time
+* display internal temperature
+* display battery voltage
+* Enough precise to detect you go upstairs...
+
+
+
+![](http://thingiverse-production-new.s3.amazonaws.com/renders/8a/81/04/3d/4c/b3810a70fd7ab7814c21242e34635cd4_preview_featured.jpg)
 
 Something small for your 3D printer : http://www.thingiverse.com/thing:1803528
+
+
+
+https://tinycircuits.com/collections/processors/products/tinyscreenplus
+https://tinycircuits.com/collections/sensors/products/barometric-pressure-tinyshield
+https://tinycircuits.com/collections/all/products/microsd-tinyshield
